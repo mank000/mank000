@@ -1,46 +1,40 @@
-# Hi, I'm Artem 👋
+# Artem — Python Backend Developer
 
-### Backend Engineer · Python & Go
+I build backend services with **Python, Django, Django REST Framework and FastAPI**. I have around two years of experience working on web applications, APIs, databases and integrations, and I am looking for a Python backend role.
 
-I build backend systems that stay predictable when traffic, integrations, and concurrency stop being predictable.
+My interests are reliable business logic, transactional state changes, background processing, reproducible deployments and practical automated testing.
 
-My focus is the full backend lifecycle: database design, APIs, transactional logic, background processing, CI/CD, logging, and monitoring. I especially enjoy solving problems around idempotency, external integrations, and PostgreSQL performance.
+## Selected projects
 
-## Tech stack
+The repositories below are public code samples, internship projects and technical assignments. They are demonstrations of engineering work, not claims of live production traffic or commercial adoption.
 
-**Languages**
+| Project | What to look at |
+| --- | --- |
+| [Vehicle Catalog & Data Pipeline](https://github.com/mank000/parsestudy) · internship / demo | Scrapy ingestion, resumable cursor-based synchronization, PostgreSQL persistence and filtering, FastAPI with JWT and cursor pagination, monitoring and synthetic-data demo. |
+| [Electronics Store & Telegram Mini App](https://github.com/mank000/tok-electronics-demo) · internship / demo | Django + PostgreSQL commerce workflows: stock reservations, order lifecycle, coupon handling, Telegram identity and shopping-state synchronization. Payments are simulated or sandbox-only. |
+| [Payment Processing Service](https://github.com/mank000/fintech-intership) · technical assignment | DRF API, transactional dispatch intents, PostgreSQL row locking, retry-safe provider requests and receipt-driven status changes. Uses a provider simulator, not real money. |
+| [Booking API](https://github.com/mank000/booking_test) · technical assignment | Async FastAPI, SQLAlchemy, Alembic, PostgreSQL, Redis and TaskIQ; booking lifecycle, idempotency and API tests. |
+| [Service Request Workflow](https://github.com/mank000/empire) · internship | Django request handling, database-backed notification delivery, Celery and deployment/backup tooling. |
+| [Equipment Catalog](https://github.com/mank000/heat-empire) · internship | Django catalog, admin workflows, quote requests, Telegram bot and deployment configuration. |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+Additional sample: [Receipt Registration & Moderation](https://github.com/mank000/firstitcompanytest) — Django authorization, constraint-backed duplicate prevention, image validation and moderation tests.
 
-**Backend**
+Some work is not available as public source code. Private repositories and client materials are kept private; I can discuss non-confidential technical decisions and my contribution within the permitted scope.
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+### Examples of my changes
 
-**Data & infrastructure**
+- [Catalog demo and Docker setup](https://github.com/mank000/parsestudy/pull/1) and [container permission fix](https://github.com/mank000/parsestudy/pull/2).
+- [Order reservations, returns and shopping-state synchronization](https://github.com/mank000/tok-electronics-demo/pull/36).
+- [Equipment catalog and filters](https://github.com/mank000/heat-empire/pull/19), [model comparison](https://github.com/mank000/heat-empire/pull/21).
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Engineering toolkit
 
-## What I care about
+- **Backend:** Python, Django, DRF, FastAPI, REST, authentication, SQLAlchemy
+- **Data:** PostgreSQL, SQL, Redis, schema migrations, transactions
+- **Async work:** Celery, TaskIQ, HTTP integrations, retries and idempotency
+- **Delivery:** Docker Compose, GitHub Actions, Linux, Nginx
+- **Quality:** pytest, Django tests, integration checks, reproducible local environments
 
-`Reliable transactions` · `Clean APIs` · `Background jobs` · `Observability` · `Performance`
+Earlier repositories include coursework and learning exercises. The projects above are a better starting point for reviewing my recent backend work.
 
-## Background
-
-- 2+ years of commercial backend development experience
-- Computer Science and Engineering student at Altai State Technical University
-- Yandex Practicum Python Developer graduate
-- Finalist at the 2025 VK hackathon
+**Open to Python backend opportunities.** / Открыт к предложениям на позицию Python backend-разработчика.
