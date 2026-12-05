@@ -19,7 +19,13 @@ The repositories below are public code samples, internship projects and technica
 
 Additional sample: [Receipt Registration & Moderation](https://github.com/mank000/firstitcompanytest) — Django authorization, constraint-backed duplicate prevention, image validation and moderation tests.
 
-Some work is not available as public source code. Private repositories and client materials are kept private; I can discuss non-confidential technical decisions and my contribution within the permitted scope.
+## Private commissioned work
+
+**Crypto Payment Gateway** — FastAPI, PostgreSQL, SQLAlchemy, Redis and Celery.
+
+Backend work on payment request idempotency, concurrent order creation, merchant-scoped authorization, confirmation tracking and precise monetary values. The latest maintenance changes include database integration tests and automated CI checks with synthetic data.
+
+The source code remains private. I can discuss non-confidential engineering decisions and my contribution within the permitted scope; no claim of production readiness or real payment volume.
 
 ### Examples of my changes
 
