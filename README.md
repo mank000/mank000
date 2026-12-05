@@ -27,6 +27,8 @@ Backend work on payment request idempotency, concurrent order creation, merchant
 
 The source code remains private. I can discuss non-confidential engineering decisions and my contribution within the permitted scope; no claim of production readiness or real payment volume.
 
+**Public code sample:** [Payment Intents Lab](https://github.com/mank000/payment-intents-demo) — an independently built portfolio demonstration of idempotent requests, concurrent event delivery, merchant isolation and synthetic confirmation tracking. This is not customer source code or a production integration.
+
 ### Examples of my changes
 
 - [Catalog demo and Docker setup](https://github.com/mank000/parsestudy/pull/1) and [container permission fix](https://github.com/mank000/parsestudy/pull/2).
